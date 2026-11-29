@@ -4,23 +4,64 @@
     "datum": "2026-11-27T11:00",
     "titel": "Zuteilung der Einzelarbeiten, erster Jour fixe (online)",
     "wer": "team",
-    "detail": "11:00 Uhr, selber Meetingraum wie beim Kick-off; erst danach ist die Teilnahme verbindlich; Quelle: Project JLU/README.md, Zeitplan",
-    "quelle": "Project JLU/README.md"
+    "detail": "11:00 Uhr, Raum https://webconf.hrz.uni-giessen.de/rooms/dfm-ur5-jl1 (Mail Busse 20.11.2026, zitiert in Obsidian/50 Kommunikation/Korrespondenz mit Busse.md); Zuteilung: eigene Arbeit ist 3.2 Aktualität und Veraltung (Zuteilungstabelle 27.11.2026, Spalte Finale Zuteilung); offen sind nur noch 2.2, 2.3, 2.4, 3.3, 1.5, 2.5; Quelle: Project JLU/README.md und Project JLU/jour-fixe/2026-11-27_agenda.md",
+    "quelle": "Project JLU/jour-fixe/2026-11-27_agenda.md",
+    "erledigt": "2026-11-27"
   },
   {
     "id": "START",
     "datum": "2026-12-01",
     "titel": "Offizieller Start des Bearbeitungszeitraums",
     "wer": "team",
-    "detail": "Ein späterer Start ist nach Absprache möglich; Quelle: Project JLU/protokolle/2026-11-20_kick-off.md",
-    "quelle": "Project JLU/protokolle/2026-11-20_kick-off.md"
+    "detail": "Offizieller Start für alle; eine frühere Abgabe ist möglich. Quelle: Project JLU/jour-fixe/2026-11-27_agenda.md und Project JLU/protokolle/2026-11-27_jour-fixe.md",
+    "quelle": "Project JLU/protokolle/2026-11-27_jour-fixe.md"
+  },
+  {
+    "id": "GESAMT_18_12",
+    "datum": "2026-12-18T11:00",
+    "titel": "Gesamtmeeting vor Weihnachten (online)",
+    "wer": "team",
+    "detail": "Bis dahin: Projektplan oder Projektskizze im eigenen Arbeitsrepo mit mindestens einer klar formulierten Hypothese (ein Satz genügt, H0/H1 nicht nötig); Entwürfe dürfen vorab zur Rückmeldung geschickt werden; Quelle: Project JLU/jour-fixe/2026-11-27_agenda.md und Project JLU/protokolle/2026-11-27_jour-fixe.md",
+    "quelle": "Project JLU/protokolle/2026-11-27_jour-fixe.md"
+  },
+  {
+    "id": "JF_29_01",
+    "datum": "2027-01-29T11:00",
+    "titel": "Großer Jour fixe aller Teams, verbindlich",
+    "wer": "team",
+    "detail": "Verbindlicher Termin der Gesamtgruppe im bekannten Online-Meetingraum; ab Januar zusätzlich Treffen je Team nach Bedarf; Quelle: Project JLU/jour-fixe/2026-11-27_agenda.md",
+    "quelle": "Project JLU/jour-fixe/2026-11-27_agenda.md"
+  },
+  {
+    "id": "JF_26_02",
+    "datum": "2027-02-26T11:00",
+    "titel": "Großer Jour fixe aller Teams, verbindlich",
+    "wer": "team",
+    "detail": "Verbindlicher Termin der Gesamtgruppe im bekannten Online-Meetingraum; Quelle: Project JLU/jour-fixe/2026-11-27_agenda.md",
+    "quelle": "Project JLU/jour-fixe/2026-11-27_agenda.md"
+  },
+  {
+    "id": "ZIEL_25_03",
+    "datum": "2027-03-25",
+    "titel": "Zieltermin für die Abgabe",
+    "wer": "person",
+    "detail": "Zieltermin, nicht die Frist: Bericht und Code sollen bis hier fertig sein; Abgabefrist ist der 01.04.2027 (voraussichtlich); Quelle: Project JLU/jour-fixe/2026-11-27_agenda.md",
+    "quelle": "Project JLU/jour-fixe/2026-11-27_agenda.md"
+  },
+  {
+    "id": "ABSCHLUSS_26_03",
+    "datum": "2027-03-26T11:00",
+    "titel": "Abschlussgespräch (optional)",
+    "wer": "team",
+    "detail": "Optional, im bekannten Online-Meetingraum; Quelle: Project JLU/jour-fixe/2026-11-27_agenda.md",
+    "quelle": "Project JLU/jour-fixe/2026-11-27_agenda.md"
   },
   {
     "id": "ABGABE",
     "datum": "2027-04-01",
     "titel": "Abgabe im Abgaberepo der Betreuung",
     "wer": "person",
-    "detail": "Spätestens Do 01.04.2027; abgegeben ist, was bis zum Stichtag im Abgaberepo liegt; Stichtag selbst noch nicht bestätigt („[Datum folgt]“ im Leitfaden); Quelle: Protokoll Kick-off 20.11.2026",
-    "quelle": "Project JLU/protokolle/2026-11-20_kick-off.md"
+    "detail": "Voraussichtliche Abgabefrist; das finale Datum folgt mit der Bestätigung der Reservierung. Das Abgaberepo legt die Betreuung an; abgegeben ist, was bis zum Stichtag dort liegt. Quelle: Project JLU/jour-fixe/2026-11-27_agenda.md",
+    "quelle": "Project JLU/jour-fixe/2026-11-27_agenda.md"
   }
 ]

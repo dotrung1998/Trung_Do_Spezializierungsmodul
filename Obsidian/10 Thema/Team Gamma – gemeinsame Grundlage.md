@@ -1,10 +1,15 @@
 ---
 titel: Team Gamma – gemeinsame Grundlage
-stand: 2026-11-21
+stand: 2026-11-29
 tags: [team, gamma]
 ---
 
 # Team Gamma — gemeinsame Grundlage
+
+> **Stand 29.11.2026.** Team Gamma hat vier Personen: 3.1, 3.2, 3.4 und 3.5 sind
+> vergeben, 3.3 ist im WiSe nicht besetzt. Die Zeile 3.3 in der Tabelle unten bleibt als
+> Platzhalter; ihre Aufgaben (Crawl-Graph, Einstiegsseiten) fallen niemandem zu.
+> Quelle: Themenzuteilung WiSe 2026/27, Stand 27.11.2026.
 
 Vorgabe aus dem Steckbrief: In den ersten drei Wochen sichert das Team **einen
 gemeinsamen Stand der Quellen** und legt fest, **welche Sachverhalte** es untersucht,

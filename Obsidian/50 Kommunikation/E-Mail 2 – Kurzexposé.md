@@ -1,11 +1,20 @@
 ---
 titel: E-Mail 2 – Kurzexposé
-stand: 2026-11-21
+stand: 2026-11-27
 zeitpunkt: nach der Zuteilung (ab 27.11.2026), vor dem Schreiben von Kapitel 5–6
-status: Entwurf, versandfertig bis auf zwei Platzhalter
+status: Exposé steht für 3.2 (27.11.2026); Mailtext und Fragen noch 3.1 — **nicht senden**
 ---
 
 # E-Mail 2 — Kurzexposé
+
+> **Stand 27.11.2026.** Zugeteilt ist **3.2 Aktualität und Veraltung**. `report/expose.tex`
+> ist umgestellt und gebaut: **1 Seite**, 0 Overfull, 0 Missing character, gerendert und
+> gelesen. **Der Mailtext hier ist noch 3.1:** Anrede-Satz („Ich arbeite seitdem an 3.1“)
+> und die drei Fragen (Faktkatalog, Goldstandard für Widersprüche, zweite Person) passen
+> nicht mehr. Vor dem Senden: Satz auf 3.2 ändern und die drei Fragen durch 3.2-Fragen
+> ersetzen — Vorschlag: (a) Viererteilung abgelaufen/überholt/tot/ungepflegt als Label,
+> (b) ein einzelner Stichtag statt Zeitreihe, (c) logistische Regression als Baseline
+> neben Gradient Boosting bei n < 300.
 
 **An:** sebastian.busse@admin.uni-giessen.de
 **Anhang:** `expose.pdf`, genau eine Seite (Quelle: `report/expose.tex`, Bauen mit
@@ -59,6 +68,9 @@ The Trung Do
 ---
 
 ## Der Inhalt der Anlage (eine Seite)
+
+> **Die Transkription unten ist die alte Fassung für 3.1** und nur noch Historie.
+> Maßgeblich ist `report/expose.tex` in der Fassung vom 27.11.2026 (3.2); von dort bauen.
 
 > Maßgeblich ist `report/expose.pdf`. Hier steht derselbe Text als Gedächtnis, damit die
 > Argumente auch ohne PDF auffindbar bleiben. Änderungen immer in `report/expose.tex`

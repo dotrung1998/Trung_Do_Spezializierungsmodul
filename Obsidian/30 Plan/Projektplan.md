@@ -1,9 +1,15 @@
 ---
 titel: Projektplan
-stand: 2026-11-21
+stand: 2026-11-27
 ---
 
 # Projektplan
+
+> **Hinweis 27.11.2026:** Zugeteilt ist **3.2 Aktualität und Veraltung** ([[Status]]). Der
+> Plan gilt in Aufwand und Phasen weiter, aber die Phasenziele stehen noch unter dem Etikett
+> „Konsistenz/Abweichungen“ (Goldstandard für Widersprüche). Für 3.2 heißt P3: Stichtag,
+> Link-Inventar, `Last-Modified`, Wayback-Fassungen, Veraltungs-Viererteilung
+> ([[3.2 Aktualität]]). Beim Überarbeiten im Januar mitziehen.
 
 360 Stunden, 17 Wochen. Das Protokoll rechnet mit **rund 22 Stunden je Woche**; auf die
 17 Wochen dieses Plans entfallen 21. Start Di 01.12.2026, Abgabe Do 01.04.2027 (vier

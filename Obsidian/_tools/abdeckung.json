@@ -1,5 +1,5 @@
 {
-  "stand": "2026-11-23 02:43",
+  "stand": "2026-11-29 15:11",
   "dateien": [
     {
       "pfad": "Project JLU/README.md",
@@ -11,6 +11,12 @@
       "pfad": "Project JLU/gitlab-leitfaden.md",
       "status": "notiz",
       "ziel": "30 Plan/GitLab-Leitfaden (Quelle).md",
+      "grund": ""
+    },
+    {
+      "pfad": "Project JLU/jour-fixe/2026-11-27_agenda.md",
+      "status": "notiz",
+      "ziel": "90 Anhänge/2026-11-27 agenda (Quelle).md",
       "grund": ""
     },
     {
@@ -29,6 +35,12 @@
       "pfad": "Project JLU/protokolle/2026-11-20_kick-off.md",
       "status": "notiz",
       "ziel": "40 Protokolle/2026-11-20 kick-off (Quelle).md",
+      "grund": ""
+    },
+    {
+      "pfad": "Project JLU/protokolle/2026-11-27_jour-fixe.md",
+      "status": "notiz",
+      "ziel": "40 Protokolle/2026-11-27 jour-fixe (Quelle).md",
       "grund": ""
     },
     {
@@ -137,7 +149,7 @@
   "unbekannt": [],
   "ohne_text": [],
   "zaehlung": {
-    "notiz": 19,
+    "notiz": 21,
     "manuell": 2,
     "ausgeschlossen": 1,
     "unbekannt": 0

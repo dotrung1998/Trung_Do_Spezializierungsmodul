@@ -1,9 +1,14 @@
 ---
 titel: Hypothesen 3.1
-stand: 2026-11-21
+stand: 2026-11-27
 ---
 
 # Hypothesen 3.1
+
+> **Nicht die eigenen Hypothesen.** Zugeteilt ist am 27.11.2026 **3.2 Aktualität und
+> Veraltung** ([[Status]]). Die drei Kandidaten hier gehören zu 3.1 und bleiben als
+> Vergleichsmuster stehen — für die eigene Arbeit werden Hypothesen zu Alter und Veraltung
+> neu formuliert (Anhaltspunkte: [[3.2 Aktualität]], [[Literatur]]).
 
 Die Vorgabe ist: eigene Hypothesen aus der Literatur ableiten und **mit der Betreuung
 abstimmen**, bevor die Arbeit beginnt. Hier drei Kandidaten, falsifizierbar formuliert.

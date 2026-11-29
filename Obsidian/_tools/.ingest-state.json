@@ -15,6 +15,14 @@
     "v": 1,
     "ziel": "30 Plan/GitLab-Leitfaden (Quelle).md"
   },
+  "Project JLU/jour-fixe/2026-11-27_agenda.md": {
+    "anhang": "90 Anhänge/2026-11-27_agenda.md",
+    "eingelesen": "2026-11-29 15:11",
+    "hash": "6cea3a5b1942b65d05bb1028e19c08830079d8052be3ce9ba2ef6175fa4def9b",
+    "text": true,
+    "v": 1,
+    "ziel": "90 Anhänge/2026-11-27 agenda (Quelle).md"
+  },
   "Project JLU/projektkarte.html": {
     "eingelesen": "2026-11-21 12:56",
     "hash": "5655c4c69b117f685e30b692dc465fdefecf48f397e5ea7806410c010fb68b71",
@@ -32,6 +40,14 @@
     "text": true,
     "v": 1,
     "ziel": "40 Protokolle/2026-11-20 kick-off (Quelle).md"
+  },
+  "Project JLU/protokolle/2026-11-27_jour-fixe.md": {
+    "anhang": "",
+    "eingelesen": "2026-11-29 15:11",
+    "hash": "0e5f427fa7a9e3168a9a8e64b5c5b2f60e3b8b99530e7120c5d29d20716ddc95",
+    "text": true,
+    "v": 1,
+    "ziel": "40 Protokolle/2026-11-27 jour-fixe (Quelle).md"
   },
   "Project JLU/steckbriefe/1-1-ordnungen-pdf.md": {
     "anhang": "",

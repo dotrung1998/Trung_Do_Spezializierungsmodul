@@ -1,6 +1,6 @@
 ---
 titel: Thema 29 – Überblick
-stand: 2026-11-21
+stand: 2026-11-27
 tags: [thema, rahmen]
 ---
 
@@ -28,6 +28,22 @@ Einzelarbeiten, jede mit eigenem Bericht und eigenem Repo:
 Die Reservierung sichert das **Projekt**, nicht die Einzelarbeit. Die Einzelarbeit
 entsteht durch zwei Themenwünsche bis Do 26.11.2026 und die Zuteilung am Fr 27.11.2026.
 Verbindlich wird die Teilnahme erst mit der Zuteilung.
+
+## Meine Einzelarbeit: 3.2 Aktualität und Veraltung
+
+**Zugeteilt am 27.11.2026 — Priorität 2 aus Mail 1.** Die Zuteilungstabelle der Betreuung
+nennt in der Spalte „Finale Zuteilung“ **3.2 – Aktualität und Veraltung**; 3.1 ging an eine
+andere Person im Team. Die Agenda führt 3.1 und 3.2 nicht mehr als offen, dazu passt die
+Tabelle ([[2026-11-27 agenda (Quelle)]]).
+
+> Wie alt sind die Informationen tatsächlich, und lässt sich Veraltung je Dokumenttyp
+> vorhersagen?
+
+Damit ist Team Gamma nicht mehr nur Rahmen, sondern **fünf Dimensionen mit einer eigenen
+Zuständigkeit**: die eigene Arbeit misst Alter und Veraltung, 3.1 Widersprüche, 3.3 Wege,
+3.4 Sprache, 3.5 Englisch. Arbeitsnotiz: [[3.2 Aktualität]], Methodik: [[Methodik]].
+**Achtung:** Bericht und Exposé in `report/` sind noch für 3.1 geschrieben
+([[Status]], [[Entscheidungen]]).
 
 ## Rahmen
 

@@ -242,7 +242,10 @@ def status_block():
         except (KeyError, ValueError):
             continue
         when = item["datum"].replace("T", ", ")
-        if delta < 0:
+        erledigt = str(item.get("erledigt") or "").strip()
+        if erledigt:
+            state = f"☑ erledigt {erledigt[8:10]}.{erledigt[5:7]}.{erledigt[0:4]}"
+        elif delta < 0:
             state = f"**überfällig seit {-delta} T.**"
         elif delta == 0:
             state = "**heute**"

@@ -407,6 +407,13 @@ def build() -> list[str]:
     post.line("**Fristen**")
     for item in fristen():
         datum = item.get("datum", "")
+        erledigt = str(item.get("erledigt") or "").strip()
+        if erledigt:
+            post.line(
+                f"☑ **{fmt_datum(datum)}** · erledigt am {fmt_datum(erledigt)} · "
+                f"{item.get('titel', '?')} · {item.get('wer', '?')}"
+            )
+            continue
         delta = days_until(datum)
         if delta is None:
             continue

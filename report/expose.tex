@@ -1,8 +1,8 @@
 % Kurzexposé -- genau eine Seite, Anlage zur Mail an die Betreuung.
 % Bauen: ./build.sh expose   ->  expose.pdf
 %
-% Bewusst eigenständig: kein Literaturverzeichnis, keine Kapitelnummern.
-% Inhaltlich auf dem Stand von report/chapters/03-05.
+% Fassung vom 27.11.2026: umgestellt auf die zugeteilte Arbeit 3.2 Aktualität und
+% Veraltung. Eigenständig: kein Literaturverzeichnis, keine Kapitelnummern.
 
 \documentclass[10pt,a4paper,ngerman]{article}
 
@@ -15,12 +15,12 @@
 \usepackage{microtype}
 
 % XeTeX mit T1-Schriften setzt das direkte Zeichen ß als "SS".
-% ��ber newunicodechar wird es auf \ss{} umgebogen -- wirkt auch unter pdfTeX.
+% Über newunicodechar wird es auf \ss{} umgebogen -- wirkt auch unter pdfTeX.
 \usepackage{newunicodechar}
 \newunicodechar{ß}{\ss{}}
 \usepackage[ngerman]{babel}
 
-\usepackage[a4paper,top=1.7cm,bottom=1.6cm,left=1.9cm,right=1.9cm]{geometry}
+\usepackage[a4paper,top=1.6cm,bottom=1.5cm,left=1.9cm,right=1.9cm]{geometry}
 \usepackage{booktabs}
 \usepackage{array}
 \usepackage{enumitem}
@@ -33,14 +33,14 @@
   {\newcommand{\matrikelnummer}{[Matrikelnummer]}}
 
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{2.5pt}
+\setlength{\parskip}{2.2pt}
 \pagestyle{empty}
-\setlist[itemize]{leftmargin=1em,itemsep=0.3pt,topsep=1pt,parsep=0pt}
-\renewcommand{\arraystretch}{1.0}
+\setlist[itemize]{leftmargin=1em,itemsep=0.2pt,topsep=1pt,parsep=0pt}
+\renewcommand{\arraystretch}{0.98}
 
 % Abschnittskopf: klein, fett, dünne Linie darunter
 \newcommand{\abschnitt}[1]{%
-  \vspace{3.5pt}%
+  \vspace{3pt}%
   {\small\bfseries #1}\par
   \vspace{-3pt}{\color{black!30}\rule{\linewidth}{0.4pt}}\par
   \vspace{-1pt}}
@@ -49,74 +49,82 @@
 
 {\footnotesize\bfseries Kurzexposé\par}
 \vspace{1pt}
-{\Large\bfseries Konsistenz über Quellen\par}
+{\Large\bfseries Aktualität und Veraltung\par}
 \vspace{0.5pt}
-{\normalsize Abweichungen zwischen Studieninformationen automatisch finden und bewerten\par}
+{\normalsize Wie alt sind die Studieninformationen, und lässt sich Veraltung vorhersagen?\par}
 \vspace{2pt}
 {\footnotesize
 The Trung Do \textbullet{} M.Sc. Data Analytics, Matrikelnummer \matrikelnummer{} \textbullet{}
 Projekt 29 (Team Gamma) \textbullet{} Betreuung: Dr. Sebastian Busse\\
-Stand: 21. November 2026 \textbullet{} Arbeitstitel \textbullet{} Prüfungsleistung: Bericht
+Stand: 27. November 2026 \textbullet{} Einzelarbeit 3.2 \textbullet{} Prüfungsleistung: Bericht
 10--15 Seiten mit Programmcode, ohne Vortrag\par}
 
 % ---------------------------------------------------------------------
 \abschnitt{Fragestellung}
 
-Dieselben Sachverhalte -- Fristen, Leistungspunkte, Modulnummern, Ansprechpartner --
-stehen an mehreren Stellen: in der Speziellen Ordnung, in den Allgemeinen Bestimmungen,
-auf der Studiengangsseite, im Studienführer und auf der Fachbereichsseite. Ob sie
-übereinstimmen, ist offen.
+Die JLU veröffentlicht dieselben Angaben mehrfach: in der Speziellen Ordnung, in den
+Allgemeinen Bestimmungen, auf der Studiengangsseite und im Studienführer. Ob sie noch
+gelten, prüft niemand systematisch. \glqq{}Veraltet\grqq{} ist dabei kein Zustand, sondern
+eine Familie von vier: \emph{abgelaufen} (Zeitangabe vor dem Stichtag), \emph{überholt}
+(Aussage gilt nicht mehr, ohne Datum), \emph{tot} (Ressource nicht erreichbar),
+\emph{ungepflegt} (kein Aktualisierungsdatum erkennbar). Vier Arten, vier Ursachen, vier
+Gegenmittel -- diese Trennung ist der Kern der Arbeit.
 
-\textbf{Leitfrage.} Welche Sachverhalte werden in mehreren Quellen unterschiedlich
-dargestellt, und wie zuverlässig lässt sich das automatisch finden?
+\textbf{Leitfrage.} Wie alt sind die Informationen zu einem Stichtag, und lässt sich
+Veraltung je Dokumenttyp aus Merkmalen vorhersagen, die man ohne inhaltliche Prüfung
+sieht?
 
-\textbf{H1 (inhaltlich).} Ein großer Teil der Abweichungen ist kein echter Widerspruch,
-sondern Folge unterschiedlicher Fassungen oder Zielgruppen; echte Widersprüche sind
-seltener, treten aber systematisch bei Fristen auf.
+\textbf{H1 (inhaltlich).} Auffälligkeiten sind überwiegend \emph{abgelaufen} und sitzen in
+terminierten Typen (Fristen, Termine, Angebote); \emph{überholt} ist seltener, betrifft
+aber die verbindlichen Ordnungstexte.
 
-\textbf{H2 (methodisch).} Sprachmodellgestützte Extraktion erreicht hohe Precision bei
-begrenztem Recall; regelbasierte Normalisierung erhöht den Recall, ohne die Precision zu
-senken.
+\textbf{H2 (methodisch).} Veraltung ist aus Metadaten (Dokumenttyp, letzte Änderung,
+Datumsangabe, Semesterbezug) besser vorhersagbar als aus Inhaltsmerkmalen; ein einfaches
+Modell ist dann gut kalibriert, trennt aber vor allem Dokumenttypen -- dieser Anteil wird
+ausgewiesen, nicht als Veraltungserfolg verkauft.
 
 % ---------------------------------------------------------------------
 \abschnitt{Daten}
 
 Öffentliche Quellen, \textbf{ein} Stichtag, ein Hash je Dokument, ein Datenblatt mit
-Umfang und Lücken.
+Umfang und Lücken. Korpus und Faktkatalog lege ich mit Team Gamma bis Mitte Dezember fest.
 
 \begin{itemize}
-  \item Spezielle Ordnung M.Sc. Data Analytics, Fassung des 3. Änderungsbeschlusses
-        (gültig ab SoSe 2026) \emph{und} die drei früheren Fassungen -- erst sie trennen
-        Versionsartefakte von echten Widersprüchen.
-  \item Allgemeine Bestimmungen (3. Änderungsfassung): dieselbe Frist steht dort allgemein
-        und in der Speziellen Ordnung speziell.
-  \item Studiengangsseite, Studienführer der Zentralen Studienberatung, Fachbereichsseite;
+  \item Spezielle Ordnung M.Sc. Data Analytics: geltende 3. Änderungsfassung \emph{und} die
+        drei früheren Fassungen -- ein eingebauter Zeitstrahl für Geltungsbeginn und
+        Veraltung.
+  \item Allgemeine Bestimmungen (3. Änderungsfassung), Studiengangsseite, Studienführer der
+        Zentralen Studienberatung (mit Redaktionsschluss im Dokument), Fachbereichsseite;
         für datierbare Fassungen die Wayback Machine (CDX-API).
+  \item Je URL einmal: HTTP-Status und \texttt{Last-Modified} am Stichtag.
 \end{itemize}
 
-Nicht erfasst: Login-Bereiche, Scans ohne Textebene, dynamische Inhalte. Korpus und
-Faktkatalog (rund zwölf Typen) lege ich mit Team Gamma bis Mitte Dezember fest.
+Nicht erfasst: Login-Bereiche, Scans ohne Textebene, dynamisch geladene Inhalte. Abruf
+schonend: \texttt{robots.txt}, begrenzte Rate, klarer User-Agent, eine Anfrage je URL,
+Ankündigung bei der Webredaktion über die Betreuung.
 
 % ---------------------------------------------------------------------
 \abschnitt{Methode}
 
-\textbf{Analyseeinheit.} Sachverhalt als Tupel aus Entität, Attribut, Wert,
-Gültigkeitsintervall, Quelle und Fundstelle -- die Definition, die
-\glqq{}derselbe Sachverhalt\grqq{} überhaupt prüfbar macht.
+\textbf{Stichtag.} Ein Datum, ein Statuslauf, ein eingefrorener Stand; spätere
+Wiederholungen ändern den berichteten Stichtag nicht.
 
-\textbf{Extraktion mit Zitatpflicht.} Sprachmodell mit festem Schema; jeder Wert muss eine
-Fundstelle mitliefern, Werte ohne Beleg werden verworfen.
+\textbf{Analyseeinheit.} Dokument bzw. Seite, bei zu kleiner Fallzahl Abschnitt; je Einheit
+Dokumenttyp, Textsorte, Datumsangabe im Text, Alter der letzten Änderung, Semesterbezug,
+eingehende Links, Crawltiefe, Sprache, Länge.
 
-\textbf{Normalisierung.} Datum (ISO 8601), Zahl, Einheit, Entitätsalias, Zielgruppe --
-sonst entstehen falsche Widersprüche.
+\textbf{Label.} Viererteilung mit Datum und Begründung je Fall, zwei unabhängige
+Durchgänge, Krippendorffs $\alpha$; daraus ein binäres Label \glqq{}veraltet\grqq{} plus
+Art. Nur so ist das Label prüfbar und nicht Meinung.
 
-\textbf{Typologie.} Echter Widerspruch, Versionsartefakt, Scope-Unterschied, Formulierung,
-Extraktionsfehler.
+\textbf{Modell.} Logistische Regression als Baseline (interpretierbar), danach Gradient
+Boosting. Berichtet werden AUC mit Konfidenzintervall, Kalibrierung (Brier, Reliability),
+die wichtigsten Merkmale und eine Fehleranalyse über 20--30 Fälle. Bei $n<300$ ist kein
+komplexes Modell zu rechtfertigen.
 
-\textbf{Evaluation.} Stratifizierte Stichprobe, Goldstandard mit zwei Durchgängen,
-Krippendorffs $\alpha$; Precision, Recall, F1 je Sachverhaltstyp mit
-Wilson-Konfidenzintervall. Die Übereinstimmung Modell/Mensch wird vor dem Lauf über den
-vollen Korpus berichtet; Fehleranalyse über 20--30 Fälle.
+\textbf{Kontrolle.} Dokumenttyp wird als Merkmal und als Stratum geführt. Ein Modell, dessen
+stärkste Prädiktoren \glqq{}PDF\grqq{} und \glqq{}Ordnung\grqq{} sind, sagt etwas über
+Dokumenttypen, nicht über Veraltung.
 
 % ---------------------------------------------------------------------
 \abschnitt{Zeitplan}
@@ -127,9 +135,9 @@ vollen Korpus berichtet; Fehleranalyse über 20--30 Fälle.
 Phase & Zeitraum & Ziel \\
 \midrule
 P1 Grundlage     & 01.12.--20.12.2026 & Literatur, Hypothesen, Korpus, Datenblatt v1 \\
-P2 Plan/Prototyp & 04.01.--17.01.2027 & Projektplan, Meilensteingespräch, Prototyp (3 Dokumente) \\
-P3 Pipeline      & 18.01.--14.02.2027 & Extraktion, Normalisierung, Vergleich, Goldstandard \\
-P4 Evaluation    & 15.02.--14.03.2027 & Annotation, Metriken, Fehleranalyse \\
+P2 Plan/Prototyp & 04.01.--17.01.2027 & Projektplan, Meilensteingespräch, Statuscheck (30 URLs) \\
+P3 Erhebung      & 18.01.--14.02.2027 & Stichtag, Link-Inventar, Status, Wayback, Label-Entwurf \\
+P4 Label/Modell  & 15.02.--14.03.2027 & Doppelannotation, $\alpha$, Merkmale, AUC, Kalibrierung \\
 P5 Schreiben     & 15.03.--28.03.2027 & Bericht vollständig \\
 P6 Abgabe        & 29.03.--01.04.2027 & Endfassung, Code, Abgabe \\
 \bottomrule
@@ -137,7 +145,8 @@ P6 Abgabe        & 29.03.--01.04.2027 & Endfassung, Code, Abgabe \\
 
 \vspace{1pt}
 {\footnotesize 21.12.2026--03.01.2027: Weihnachtspause, Korpus eingefroren.
-\textbf{Bitte:} kurze Rückmeldung, ob Fragestellung, Datenzuschnitt und Evaluationsplan so
-tragen -- bevor ich Kapitel 5 und 6 schreibe.\par}
+\textbf{Bitte:} kurze Rückmeldung, ob Fragestellung, Datenzuschnitt und Evaluationsplan
+tragen -- besonders, ob die Viererteilung als Label und ein einzelner Stichtag genügen --,
+bevor ich Kapitel 5 und 6 schreibe.\par}
 
 \end{document}

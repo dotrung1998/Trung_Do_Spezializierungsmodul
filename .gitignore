@@ -32,3 +32,11 @@ report/expose.pdf
 
 # Lokale Titelblatt-Daten: echte Matrikelnummer, nur auf diesem Rechner
 report/private.tex
+
+# ZIP-Export des Gesamtrepos (maßgeblich bleibt der Ordner "Project JLU/")
+project-jlu-main.zip
+project-jlu-main/
+
+# Lokaler Klon des JLU-Gesamtrepos (enthält Namen anderer Studierender)
+gitlab/
+

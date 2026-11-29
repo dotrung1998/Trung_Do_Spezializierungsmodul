@@ -9,6 +9,17 @@ Gilt für 3.1 vollständig, für 3.2 in den Teilen Korpus, Label, Metriken und
 Reproduzierbarkeit. Das ist das Rückgrat des Berichts und der Grund, warum die Arbeit
 in einem Data-Analytics-Modul besteht.
 
+> **Stand 27.11.2026 — zugeteilt ist 3.2.** Gültig bleiben: **2** (Korpus, Stichtag,
+> Fassungen), **5** (zwei Durchgänge und Krippendorffs α — nur auf das Veraltungs-Label
+> statt auf Widersprüche), **6** (Metriken: AUC und Kalibrierung statt Precision/Recall;
+> die Zeile „AUC + Kalibrierung | nur 3.2“ ist jetzt die Hauptzeile), **8**
+> (Reproduzierbarkeit), **9** (was im Bericht stehen muss). **Neu zu schreiben:** **1**
+> (Analyseeinheit ist Dokument bzw. Abschnitt, nicht der Sachverhalt als Tupel), **3**
+> (keine Extraktion mit Zitatpflicht, sondern Stichtag, Statuscheck, Datumsangaben lesen),
+> **4** (Normalisierung nur für Datumsangaben und Semesterbezug), **7** (Fehlerklassen des
+> Vorhersagemodells statt Extraktionsfehler). Vorlage für die neue Fassung:
+> [[3.2 Aktualität]] und `report/expose.tex` (Stand 27.11.2026).
+
 ## Grundprinzip
 
 Jede Aussage im Bericht hat vier Bestandteile: **Bezugsgröße, Stichprobe, Messgröße,

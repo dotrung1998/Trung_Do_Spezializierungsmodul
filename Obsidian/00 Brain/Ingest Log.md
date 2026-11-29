@@ -9,6 +9,9 @@ Nicht von Hand bearbeiten.
 
 | Zeitpunkt | Aktion | Quelle | Ziel |
 |---|---|---|---|
+| 2026-11-29 15:11 | geändert | `Project JLU/jour-fixe/2026-11-27_agenda.md` | `90 Anhänge/2026-11-27 agenda (Quelle).md` |
+| 2026-11-29 15:11 | neu | `Project JLU/protokolle/2026-11-27_jour-fixe.md` | `40 Protokolle/2026-11-27 jour-fixe (Quelle).md` |
+| 2026-11-27 11:02 | neu | `Project JLU/jour-fixe/2026-11-27_agenda.md` | `90 Anhänge/2026-11-27 agenda (Quelle).md` |
 | 2026-11-23 02:43 | geändert | `Project JLU/README.md` | `10 Thema/Projektrahmen (Quelle).md` |
 | 2026-11-23 02:43 | geändert | `Project JLU/gitlab-leitfaden.md` | `30 Plan/GitLab-Leitfaden (Quelle).md` |
 | 2026-11-23 02:43 | geändert | `Project JLU/protokolle/2026-11-20_kick-off.md` | `40 Protokolle/2026-11-20 kick-off (Quelle).md` |
