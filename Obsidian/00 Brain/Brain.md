@@ -1,6 +1,6 @@
 ---
 titel: Brain
-stand: 2026-11-21
+stand: 2026-11-29
 status: aktiv
 ---
 
@@ -20,6 +20,11 @@ Gamma** mit fünf Einzelarbeiten (3.1–3.5). Eine davon wird die eigene Arbeit.
 Wichtig für die Planung: Projekt 29 ist der Rahmen, nicht die Einzelarbeit. Die
 Einzelarbeit entsteht erst durch die Themenwünsche (Priorität 1 und 2) bis Do 26.11.2026
 und die Zuteilung am Fr 27.11.2026, 11:00 Uhr.
+
+**Meine Einzelarbeit seit dem 27.11.2026: 3.2 Aktualität und Veraltung** — Priorität 2 aus
+Mail 1, so entschieden von der Betreuung (Zuteilungstabelle, Spalte „Finale Zuteilung“);
+3.1 ging an eine andere Person im Team. Arbeitsnotiz: [[3.2 Aktualität]]. Der Bericht in
+`report/` ist noch für 3.1 geschrieben und muss umgestellt werden, bevor etwas rausgeht.
 
 Gewählte Prüfungsleistung: **kein Vortrag** → Bericht **10–15 Seiten** mit Programmcode
 (die Alternative wäre 5–10 Seiten + Vortrag 20–30 Min.). Das ist die Variante mit mehr
@@ -57,8 +62,48 @@ Schreib-, aber weniger Redeanteil und passt zum Ziel „höchste Note mit belegt
   24.11.2026 **gesendet**: zwei Themenwünsche, Variante A, HRZ-Kennung, ZAD-Workspace als
   Rückfallebene; Wortlaut in [[Korrespondenz mit Busse]]. Nächstes Ereignis: Zuteilung am
   Fr 27.11., 11:00; Vorbereitung mit beiden Fragen in [[Jour fixe 2026-11-27]].
-- Offen: Themenwünsche absenden (Frist Do 26.11.), GitLab-Zugang, Team-Gamma-Absprache zum
-  gemeinsamen Quellenstand nach der Zuteilung am 27.11.
+- 26.11.2026: **Sprechzettel für den Jour fixe** als zwei Discord-Nachrichten gesendet
+  (Begrüßung, Kombinationsfrage, VPN/GitLab, Team-Vorschlag, Prüfungsvariante, Abschluss).
+  Inhaltliche Grundlage bleibt [[Jour fixe 2026-11-27]]. Termin: Fr 27.11., 11:00, Dauer
+  nicht angekündigt (mit 60 Minuten rechnen), Zuteilung zuerst.
+- 27.11.2026: **Raum und GitLab geklärt.** Jour fixe um 11:00 im Raum
+  <https://webconf.hrz.uni-giessen.de/rooms/dfm-ur5-jl1>; Unterlagen:
+  <https://next.hessenbox.de/index.php/s/x6FFHdC5wzpEjSB> (beide HTTP 200, Quelle:
+  [[Korrespondenz mit Busse]]). GitLab antwortet ohne VPN (HTTP 302) — **kein VPN-Antrag**;
+  die zweite Frage im Termin betrifft nur noch die Einladung ins Gesamtrepo.
+- 27.11.2026: **Agenda des Jour fixe eingelesen** (neuer Ordner `jour-fixe/` im Gesamtrepo,
+  Datei als `Project JLU/jour-fixe/2026-11-27_agenda.md` übernommen). Inhalt: Zuteilung
+  vorläufig — offen nur 2.2, 2.3, 2.4, 3.3, 1.5, 2.5; **zugeteilt ist 3.2** (Tabelle der
+  Betreuung);
+  Termine bis zur Abgabe (18.12., 29.01., 26.02., Ziel 25.03., Abschluss 26.03., Frist
+  01.04. voraussichtlich); Hinweise zu schonendem Abrufen von Webseiten. Quelle:
+  [[2026-11-27 agenda (Quelle)]].
+- 27.11.2026: **ZAD-Workspace eingerichtet** (Mail der Betreuung): Zugang
+  <https://desktop--trung-do-vm--sebastianbusse.code.zad-giessen.de/> (HTTP 401, also
+  erreichbar), Beta-Stand, Support über Christian Uhl, Laufzeit zunächst 24 Stunden mit
+  automatischem Stopp und Zustandsspeicherung. Gewünschte Schedule: **Mo–Fr
+  12:00–21:00**. Der Workspace ist damit Arbeitsumgebung für Statuscheck, Wayback und
+  Modell, nicht mehr nur Rückfallebene. Die falsche StudIP-Datei ist **geklärt**: die
+  Betreuung schaut nur die neueste Version an und löscht die `.txt`-Datei (Satz im
+  Wortlaut in [[Korrespondenz mit Busse]] — die Mail wurde im Postfach versehentlich
+  gelöscht). Antwortmail nennt deshalb nur noch die Zeiten und ist als Entwurf dort
+  abgelegt, noch nicht gesendet. Details: [[Status]].
+- 29.11.2026: **Gesamtrepo geklont** (`gitlab/project-jlu`, gitignored) und
+  **Ergebnisprotokoll + Themenzuteilung** eingelesen. Neu: eigenes Arbeitsrepo mit
+  Einladung der Betreuung, eine Hypothese in einem Satz bis 18.12., Team Gamma mit vier
+  Personen (3.1, 3.2, 3.4, 3.5; 3.3 offen), Workspace bis 24 Kerne/32 GB. Fristen tragen
+  jetzt `erledigt` (Discord zeigt den 27.11. nicht mehr als überfällig); Glance hat im
+  JLU-Tab die Untertabs Tổng quan · JLU Spez · JLU Vis, mit dem 3.2-Zeitplan unter
+  JLU Spez. Die Karte „Việc cần làm“ ist direkt abhakbar; jeder Haken schreibt
+  [[3.2 Aufgaben (auto)]]. Details: [[Status]].
+- 29.11.2026: **Arbeitsrepo lokal angelegt** — `gitlab/gamma-3-2-aktualitaet`, Branch
+  `main`, Commit `6c7e080`: Pflichtstruktur nach dem Leitfaden, README mit Fragestellung
+  3.2, Datenblatt als Gerüst, `.gitignore` für Rohdaten und Titelblatt-PDFs. Der Remote
+  im JLU-GitLab fehlt noch (Anmeldung mit der HRZ-Kennung nötig); Schritte in
+  [[GitLab-Zugang und Repo-Anlage]].
+- Offen: Remote des Arbeitsrepos + Einladung der Betreuung, Antwortmail an die Betreuung,
+  erster Workspace-Login, Projektplan und eine Hypothese bis 18.12.; danach erste
+  Messung. Das Protokoll liegt vor (29.11.), die Zuteilung 3.2 ist bestätigt.
 
 ## Board
 

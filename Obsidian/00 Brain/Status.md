@@ -1,9 +1,35 @@
 ---
 titel: Status
-stand: 2026-11-24
+stand: 2026-11-29
 ---
 
 # Status
+
+## Meine Einzelarbeit — 3.2 Aktualität und Veraltung
+
+**Die Rolle:** Zugeteilt ist **3.2 Aktualität und Veraltung** — Priorität 2 aus Mail 1, nach
+Entscheidung der Betreuung. Frage: *Wie alt sind die Informationen tatsächlich, und lässt
+sich Veraltung je Dokumenttyp vorhersagen?* Arbeitsnotiz: [[3.2 Aktualität]].
+
+**Beleg.** Die Zuteilungstabelle der Betreuung (Stand 27.11.2026, Spalte „Finale Zuteilung“)
+führt für diese Person **3.2 – Aktualität und Veraltung**; Themenwunsch 1 war 3.1, Wunsch 2
+war 3.2. 3.1 ging an eine andere Person im Team. Die Agenda vom 27.11. nennt 3.1 und 3.2
+nicht mehr als offen — dazu passt die Tabelle ([[2026-11-27 agenda (Quelle)]]).
+
+**Bestätigung.** Das Ergebnisprotokoll des Termins liegt vor
+(`Project JLU/protokolle/2026-11-27_jour-fixe.md`, eingelesen am 29.11.2026); es bestätigt
+Start und Zuteilung. Verbleibend ist die Eintragung auf der SPZ-Plattform. Ein Wechsel
+auf ein offenes Thema (2.2, 2.3, 2.4, 3.3, 1.5, 2.5) wäre laut Agenda möglich, ist aber
+nicht geplant.
+
+**Team.** Team Gamma hat vier Personen. Vergeben sind 3.1, 3.2, 3.4 und 3.5; 3.3 ist
+offen (Themenzuteilung WiSe 2026/27, Stand 27.11.2026, lokal in
+`gitlab/project-jlu/themenzuteilung/wise-2026-27.md`).
+
+**Was daran hängt — wichtig.** `report/` (22 Seiten, 13 Textseiten), `report/expose.tex` und
+[[E-Mail 2 – Kurzexposé]] sind **für 3.1 geschrieben**. Der Korpus bleibt derselbe, aber
+Fragestellung, Hypothesen, Kapitel 3–8, Anhang A.1 (Faktkatalog) und A.3 sind auf Aktualität
+und Veraltung umzustellen. Nichts davon geht unverändert an die Betreuung ([[Entscheidungen]]).
 
 ## Fristen
 
@@ -14,26 +40,116 @@ Bezugsdatum: Sa 21.11.2026. Tage in Klammern ab Bezugsdatum.
 | sofort | Einmal im JLU-GitLab anmelden, HRZ-Kennung per Mail an die Betreuung | — | ☑ 24.11. (Kennung in Mail 1) |
 | Do 26.11.2026 | Zwei Themenwünsche (P1, P2) per Mail an die Betreuung | 5 | ☑ 24.11. gesendet |
 | vor Di 01.12.2026 | Prüfungsleistung mitteilen: **Bericht 10–15 S. + Code, kein Vortrag** | 10 | ☑ 24.11. (in Mail 1) |
-| Fr 27.11.2026, 11:00 | Zuteilung der Einzelarbeiten + erster Jour fixe (online, selber Raum) | 6 | ☐ |
-| Di 01.12.2026 | Offizieller Start | 10 | — |
-| KW 1–2 / Januar | Grober Projektplan + Meilensteingespräch (Termin folgt) | — | ☐ |
-| Do 01.04.2027 | Abgabe im Abgaberepo der Betreuung | 131 | ☐ |
+| Fr 27.11.2026, 11:00 | Zuteilung der Einzelarbeiten + erster Jour fixe, Raum <https://webconf.hrz.uni-giessen.de/rooms/dfm-ur5-jl1> | 6 | ☑ zugeteilt: **3.2** |
+| Di 01.12.2026 | Offizieller Start für alle; frühere Abgabe möglich | 10 | — |
+| Fr 18.12.2026, 11:00 | Gesamtmeeting; bis dahin Projektplan/Projektskizze im Arbeitsrepo mit mindestens einer Hypothese | 27 | ☐ |
+| Fr 29.01.2027, 11:00 | Großer Jour fixe aller Teams, **verbindlich** | 69 | ☐ |
+| Fr 26.02.2027, 11:00 | Großer Jour fixe aller Teams, **verbindlich** | 97 | ☐ |
+| Do 25.03.2027 | Zieltermin für die Abgabe (Puffer vor der Frist) | 124 | ☐ |
+| Fr 26.03.2027, 11:00 | Abschlussgespräch, optional | 125 | ☐ |
+| Do 01.04.2027 | Abgabe im Abgaberepo der Betreuung (voraussichtlich; finales Datum folgt) | 131 | ☐ |
+
+## ZAD-Workspace (27.11.2026)
+
+Die Betreuung hat den Workspace eingerichtet (Mail vom 27.11.2026, Wortlaut in
+[[Korrespondenz mit Busse]]):
+
+- **Zugang:** <https://desktop--trung-do-vm--sebastianbusse.code.zad-giessen.de/> — am
+  27.11.2026 geprüft: **HTTP 401**, also Host erreichbar und Anmeldung nötig (kein 404).
+- **Beta-Stand.** Fehler und technische Probleme sind möglich; Support und jedes Feedback
+  laufen über **Christian Uhl**, den Verantwortlichen für das Cluster (im Cc).
+- **Laufzeit:** zunächst **24 Stunden**, dann fährt das System automatisch herunter und
+  **speichert den Zustand**. Außerhalb einer Schedule ist der Workspace nicht erreichbar.
+- **Schedule:** gewünscht **Mo–Fr 12:00–21:00**, kein Wochenende. Die Betreuung
+  konfiguriert sie (Beispiele in seiner Mail: 09:00–17:00 oder Abendstunden).
+- **Hardware:** genaue Spezifikationen oder Erhöhung direkt bei Busse bzw. Uhl erfragen.
+
+Damit ist die Rechenumgebung nicht mehr nur Rückfallebene (so stand es in Mail 1), sondern
+der Ort für Statuscheck, Wayback-Auswertung und Modellrechnung. Der eigene Rechner bleibt
+Arbeitsplatz. Wegen des Beta-Stands braucht der Stichtagslauf einen zweiten Termin als
+Rückfall.
+
+## Gesamtrepo und neue Vorgaben (29.11.2026)
+
+Das Gesamtrepo ist lokal geklont: `gitlab/project-jlu` (in `.gitignore`, Commit `a2a6acc`,
+Branch `main`). Neu darin: das **Ergebnisprotokoll** vom 27.11. und die
+**Themenzuteilung**; die Agenda wurde im Punkt 01.12. korrigiert („Offizieller Start“,
+ohne den Zusatz „keine Termine“). Quelle: `gitlab/project-jlu/`; das Protokoll liegt
+zusätzlich als `Project JLU/protokolle/2026-11-27_jour-fixe.md` im Vault.
+
+Was daraus folgt:
+
+- **Eigenes Arbeitsrepo:** Jede Person legt im eigenen GitLab-Account ein Projekt an,
+  getrennt vom Gesamtrepo, und lädt die Betreuung als Reporter oder Gast ein. Das
+  Abgaberepo legt die Betreuung später an.
+- **Hypothese:** Bis 18.12. genügt **eine** klar formulierte Hypothese, ein Satz; H0/H1
+  ist nicht nötig, die Betreuung gibt sie nicht vor. Entwürfe dürfen vorab zur
+  Rückmeldung geschickt werden.
+- **Team Gamma:** vier Personen, 3.1, 3.2, 3.4 und 3.5 vergeben; 3.3 offen.
+- **Workspace:** bis 24 CPU-Kerne, 32 GB RAM, GPU auf Anfrage, lokale und externe
+  Modelle, Zugang ohne VPN. Testbetrieb; Backups legt jede Person selbst an.
+- **Abrufe:** Die JLU-IT sperrt bei zu vielen oder ungewöhnlich getakteten Anfragen.
+  Umfang und Zeitpunkt planen, robots.txt beachten, einige Sekunden zwischen Anfragen,
+  Datenkorpus selbst erstellen.
+- **Fristen:** Der 27.11. trägt in `fristen.json` jetzt `erledigt`; Discord zeigt ihn
+  als „erledigt“ statt „überfällig“.
+- **Glance:** Der JLU-Tab hat die Untertabs Tổng quan · JLU Spez · JLU Vis. JLU Spez
+  zeigt den detaillierten 3.2-Zeitplan; der Klon erscheint mit seinen letzten Commits.
+  Die Karte „Việc cần làm“ ist direkt abhakbar; der Haken landet in
+  `ops/data/jlu-spez-plan-done.json` und in `30 Plan/3.2 Aufgaben (auto).md`.
+  Schreibfehler an der Notiz rollen den Haken zurück und werden auf der Karte
+  gemeldet; die Untertabs blitzen beim Wechsel nicht mehr in der Hauptnav auf.
 
 ## Nächste Aktion
+
+**Neu am 29.11.2026:** Gesamtrepo geklont, Protokoll und Themenzuteilung gelesen
+(Abschnitt „Gesamtrepo und neue Vorgaben“). Offen und als Nächstes: (a) eigenes
+Arbeitsrepo anlegen und die Betreuung einladen; (b) Antwortmail an die Betreuung mit den
+Nutzungszeiten Mo–Fr 12:00–21:00; Entwurf steht in [[Korrespondenz mit Busse]], gesendet
+ist nichts; (c) die richtige Lösung als neuere Version in StudIP hochladen; (d) erster
+Login im Workspace und prüfen, ob Python/R vorhanden sind und ob Abrufe nach außen
+erlaubt sind; (e) Projektplan und eine Hypothese bis 18.12. im Arbeitsrepo.
+
+**Stand 29.11.2026 — Arbeitsrepo lokal fertig.** `gitlab/gamma-3-2-aktualitaet`
+(Branch `main`, Commit `6c7e080`) trägt die Pflichtstruktur des Leitfadens und die
+Fragestellung 3.2; Rohdaten, `.env` und die PDFs mit Titelblatt sind ignoriert. Offen ist
+nur der Remote: Projekt privat im eigenen Namensraum anlegen, Betreuung als Reporter
+einladen, `git remote add` und `git push -u origin main`. Schritte:
+[[GitLab-Zugang und Repo-Anlage]].
 
 **Erledigt am 24.11.2026:** [[E-Mail 1 – Themenwünsche]] ist gesendet — zwei Themenwünsche,
 Variante A, HRZ-Kennung, ZAD-Workspace als Rückfallebene. Wortlaut: [[Korrespondenz mit Busse]].
 
-**Jetzt:** Antwort abwarten. Am **Fr 27.11.2026, 11:00** Zuteilung und erster Jour fixe
-(online, selber Raum). Ablauf, beide Fragen und der Vorschlag an Team Gamma stehen in
-[[Jour fixe 2026-11-27]].
+**Jetzt (27.11.2026): zugeteilt ist 3.2 Aktualität und Veraltung.** Die Agenda der Betreuung
+ist eingelesen ([[2026-11-27 agenda (Quelle)]]), die Zuteilungstabelle bestätigt 3.2;
+offen sind nur noch 2.2, 2.3, 2.4, 3.3, 1.5, 2.5. Stand der Schritte: ☑ (1) Zuteilung in
+[[Korrespondenz mit Busse]] eingetragen; ☑ (2) `report/expose.tex` auf 3.2 umgestellt und
+gebaut: **1 Seite**, 0 Overfull, 0 Missing character, Textprobe gelesen. **Offen:**
+(3) [[E-Mail 2 – Kurzexposé]] — Mailtext und die drei Fragen sind noch 3.1, das Exposé
+selbst steht; (4) Kapitel 3–8 und Anhang A.1/A.3 auf Aktualität und Veraltung umschreiben.
+Der Bericht ist derzeit für 3.1 geschrieben — er darf so nicht raus. Raum (Mail vom 20.11.2026):
+<https://webconf.hrz.uni-giessen.de/rooms/dfm-ur5-jl1>.
 
-**Danach:** [[E-Mail 2 – Kurzexposé]] mit `expose.pdf` senden, sobald zugeteilte Dimension
-und Datum des Jour fixe feststehen. Vorlage: `E-Mail-2-versandfertig.txt` im Projektordner.
+**26.11.2026, 23:30 — Sprechzettel verschickt.** Die Sätze für den Termin sind als zwei
+Discord-Nachrichten im Kanal (HTTP 204 je Nachricht): Begrüßung, Zuteilung, Frage zur
+Kombination, Frage zu VPN und GitLab, Vorschlag an Team Gamma, Prüfungsvariante,
+Abschluss. Quelle bleibt [[Jour fixe 2026-11-27]]; der Sprechzettel ist nur die
+Kurzfassung zum Vorlesen. Dauer des Termins ist nicht angekündigt — mit 60 Minuten
+rechnen, Zuteilung zuerst.
 
-**VPN (blockiert den GitLab-Zugang):** Studierende erhalten VPN nur auf Antrag einer
-Lehrperson beim HRZ. Befund, Mailtext und alle Schritte stehen in
-[[GitLab-Zugang und Repo-Anlage]].
+**Danach:** [[E-Mail 2 – Kurzexposé]] senden, **aber erst nach dem Umbau auf 3.2**. Datum
+des Jour fixe (27.11.2026) und Dimension (3.2) stehen fest; der Platzhalter `[Datum]` kann
+gefüllt werden, `[3.1 Konsistenz über Quellen]` wird zu `[3.2 Aktualität und Veraltung]`.
+Die drei Fragen der Mail (Faktkatalog, Goldstandard für Widersprüche) sind 3.1-Fragen und
+müssen ersetzt werden. Vorlage: `E-Mail-2-versandfertig.txt` im Projektordner.
+
+**GitLab (27.11.2026): kein VPN nötig.** `https://gitlab.ub.uni-giessen.de/` antwortet vom
+eigenen Anschluss mit HTTP 302; die Sperre vom 23.11. (TCP 443 Timeout) ist weg. Der
+VPN-Antrag entfällt. Offen ist nur die Einladung ins Gesamtrepo `project-jlu`, danach das
+eigene Projekt. Befund und Schritte: [[GitLab-Zugang und Repo-Anlage]].
+
+**Erledigt am 27.11.2026:** Raum-Link und Cloudspeicher-Link aus der Mail vom 20.11. sind
+geprüft und im Vault eingetragen ([[Korrespondenz mit Busse]]).
 
 ## Formatvorgaben geklärt (24.11.2026)
 
@@ -219,16 +335,18 @@ bleiben alle Messzahlen offen — die Kette ist scharf, aber ohne Daten tut sie 
 | Datenquellen | Adressen und Fassungen erfasst | [[Datenquellen]] |
 | Hypothesen | drei Kandidaten, falsifizierbar | [[Hypothesen 3.1]] |
 | Projektplan | 17-Wochen-Raster | [[Projektplan]] |
-| GitLab-Repo | noch nicht angelegt; Zugang nur per VPN, Antrag der Betreuung nötig (23.11. geprüft) | [[GitLab-Zugang und Repo-Anlage]] |
+| GitLab | Gesamtrepo geklont (29.11.); eigenes Arbeitsrepo `gamma-3-2-aktualitaet` **lokal fertig** (29.11., `6c7e080`), Remote und Einladung offen | [[GitLab-Zugang und Repo-Anlage]] |
 | Kommunikation | E-Mail 1 versandfertig; **E-Mail 2 inkl. Exposé layoutgeprüft und versandfertig** (2 Platzhalter, Sperrdatum 27.11.) | [[Kommunikationsplan]] · [[E-Mail 2 – Kurzexposé]] |
 | Satz | `report/` baut mit tectonic: Bericht 22 Seiten (13 Textseiten), Exposé 1 Seite; **9 `\todo` offen** (7 Messzahlen, 2 Entscheidungen) | [[LaTeX-Bericht]] |
 
 ## Was in dieser Woche zählt
 
-1. Mail raus (Frist 26.11. ist hart, danach entscheidet die Zuteilung ohne die eigene Stimme).
-2. GitLab-Zugang real testen, nicht nur „sollte gehen" — SSH nur im Uninetz oder per VPN,
-   sonst HTTPS mit persönlichem Token.
-3. Nichts weiter bauen. Vor der Zuteilung ist jede Codezeile Spekulation.
+1. Eigenes Arbeitsrepo anlegen und die Betreuung als Reporter oder Gast einladen
+   (Pflicht aus dem Protokoll vom 27.11.).
+2. Antwortmail mit den Workspace-Zeiten senden; danach erster Login und prüfen, ob
+   Python/R vorhanden sind und Abrufe nach außen erlaubt sind.
+3. Projektplan und **eine** klar formulierte Hypothese bis 18.12. im Arbeitsrepo;
+   parallel den Bericht von 3.1 auf 3.2 umstellen.
 
 ## Automatisch (Fristen und Board)
 
@@ -236,13 +354,18 @@ Dieser Block wird bei jedem Tageslauf aus `Obsidian/_tools/fristen.json` und dem
 neu geschrieben. Nicht von Hand bearbeiten — Änderungen gehören in `fristen.json`.
 
 <!-- AUTO:START -->
-**Fristen (automatisch, Stand 2026-11-28)**
+**Fristen (automatisch, Stand 2026-11-29)**
 
 | Termin | Was | Abstand | Wer |
 |---|---|---|---|
-| 2026-11-27, 11:00 | Zuteilung der Einzelarbeiten, erster Jour fixe (online) | **überfällig seit 1 T.** | team |
-| 2026-12-01 | Offizieller Start des Bearbeitungszeitraums | in 3 Tagen | team |
-| 2027-04-01 | Abgabe im Abgaberepo der Betreuung | in 124 Tagen | person |
+| 2026-11-27, 11:00 | Zuteilung der Einzelarbeiten, erster Jour fixe (online) | ☑ erledigt 27.11.2026 | team |
+| 2026-12-01 | Offizieller Start des Bearbeitungszeitraums | in 2 Tagen | team |
+| 2026-12-18, 11:00 | Gesamtmeeting vor Weihnachten (online) | in 19 Tagen | team |
+| 2027-01-29, 11:00 | Großer Jour fixe aller Teams, verbindlich | in 61 Tagen | team |
+| 2027-02-26, 11:00 | Großer Jour fixe aller Teams, verbindlich | in 89 Tagen | team |
+| 2027-03-25 | Zieltermin für die Abgabe | in 116 Tagen | person |
+| 2027-03-26, 11:00 | Abschlussgespräch (optional) | in 117 Tagen | team |
+| 2027-04-01 | Abgabe im Abgaberepo der Betreuung | in 123 Tagen | person |
 
 Board: 4 von 17 Karten erledigt; Quellenstand in [[Abgaben (auto)]].
 <!-- AUTO:END -->

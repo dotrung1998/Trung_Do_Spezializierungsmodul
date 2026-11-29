@@ -1,6 +1,6 @@
 ---
 titel: Entscheidungen
-stand: 2026-11-21
+stand: 2026-11-29
 ---
 
 # Entscheidungen
@@ -393,3 +393,196 @@ nimmt ein Paket, das die Trennstellen nach dem Laden ändert.
 **Verworfen.** `\sloppy` für das ganze Dokument (weitet alle Absätze, um ein Problem in
 zwei Zeilen zu lösen). Kürzen der Adressen in `literatur.bib` (eine Quelle wird nicht
 gekürzt, damit sie in eine Zeile passt).
+
+## 2026-11-27 — VPN entfällt, Raum-Link aus der Einladungsmail übernommen
+
+**Entscheidung.** Kein VPN-Antrag. `https://gitlab.ub.uni-giessen.de/` antwortet seit dem
+27.11.2026 vom eigenen Anschluss **ohne VPN** (HTTP 302). Die zweite Frage für den Jour
+fixe schrumpft damit auf die Einladung ins Gesamtrepo; „VPN" wird nicht mehr gefragt.
+Der Raum für den Termin ist <https://webconf.hrz.uni-giessen.de/rooms/dfm-ur5-jl1>, die
+Unterlagen liegen unter <https://next.hessenbox.de/index.php/s/x6FFHdC5wzpEjSB>.
+**Grund.** Die Sperre vom 23.11. (TCP 443 im Timeout) galt der IT-Sicherheitslücke, die die
+Betreuung am 20.11.2026 angekündigt hatte; sie ist geschlossen. Ein Antrag einer Lehrperson
+beim HRZ wäre Aufwand ohne Gegenwert und hätte den Termin mit einer Frage belastet, die
+sich zwei Stunden vorher von selbst erledigt hat.
+**Folge.** [[Jour fixe 2026-11-27]] Abschnitt 2 ist auf die Repo-Einladung gekürzt,
+[[Status]] und [[GitLab-Zugang und Repo-Anlage]] tragen den neuen Stand,
+[[Korrespondenz mit Busse]] enthält die Mail vom 20.11. im Wortlaut (bisher fehlte sie).
+**Offen.** Erster echter Login und erster Push belegen den Zugang; dabei prüfen, ob der
+Satz in Mail 1 („Ich habe mich einmal unter https://gitlab.ub.uni-giessen.de angemeldet")
+zutrifft — sonst im Termin korrigieren.
+**Belegt.** Raum HTTP 200, Cloudspeicher HTTP 200, GitLab HTTP 302 — alle am 27.11.2026
+von diesem Rechner geprüft. Der erste Versuch mit falsch abgelesenem Token gab 404; der
+Link im Vault ist der geprüfte.
+**Verworfen.** VPN vorsorglich beantragen (unnötig, blockiert den Termin mit einer
+Altlast). Den Raum-Link aus dem Gedächtnis oder aus dem Kick-off-Protokoll ableiten (das
+Protokoll nennt keinen Link — deshalb fehlte er bis heute im Vault).
+
+## 2026-11-27 — Agenda des Jour fixe aufgenommen, 3.1 als eigene Arbeit festgehalten
+
+**Entscheidung.** Das Gesamtrepo wird ab jetzt in der Fassung gelesen, die am 27.11.2026 im
+GitLab steht (ZIP-Export `project-jlu-main/`). Neu darin: der Ordner `jour-fixe/` mit
+`2026-11-27_agenda.md` und eine CI-Datei `.gitlab-ci.yml`. Die Agenda ist als
+`Project JLU/jour-fixe/2026-11-27_agenda.md` übernommen und per `ingest.py` eingelesen
+([[2026-11-27 agenda (Quelle)]]). Die eigene Arbeit ist **3.1 Konsistenz über Quellen**.
+**Grund.** Die Agenda nennt als noch offen nur 2.2, 2.3, 2.4, 3.3, 1.5 und 2.5; 3.1 und 3.2
+sind damit vergeben, und 3.1 war Priorität 1 aus Mail 1. Die Termine (18.12., 29.01.,
+26.02., Ziel 25.03., Abschluss 26.03.) und die Hinweise zum schonenden Abrufen von
+Webseiten sind neue Vorgaben und gehören in den Vault, nicht nur in die Datei.
+**Folge.** [[Status]] trägt die Rolle oben und die neuen Fristen, `fristen.json` acht
+Einträge mit Quelle, [[Thema 29 – Überblick]] und [[Jour fixe 2026-11-27]] sind ergänzt.
+Die Abgabefrist 01.04.2027 gilt nur noch als **voraussichtlich** („finales Datum folgt mit
+der Bestätigung der Reservierung“); der Zieltermin 25.03.2027 ist neu und wird als Puffer
+geplant.
+**Offen.** Die Agenda nennt keine Namen. Die Zuordnung 3.1 zu dieser Person bestätigen das
+Protokoll (`protokolle/2026-11-27_gesamtgruppe.md`) und die SPZ-Plattform. Bis dahin steht
+in allen Notizen „vorläufig“. Ein Wechsel auf ein offenes Thema bleibt möglich, ist aber
+nicht geplant.
+**Verworfen.** Das ganze heruntergeladene Repo über `Project JLU/` kopieren (die übrigen
+Dateien unterscheiden sich nur in Tabellenformatierung; das hätte 19 Quellen als
+„geändert“ markiert, ohne inhaltlichen Gewinn). `.gitlab-ci.yml` in den Vault spiegeln
+(reine GitLab-Vorlage für SAST und Secret Detection, kein Projektinhalt — der Hinweis steht
+in [[GitLab-Zugang und Repo-Anlage]]). Eines der offenen Themen (etwa 3.3) annehmen (3.1 war
+Priorität 1 und die Arbeit ist bereits darauf aufgebaut).
+
+> **Korrektur am selben Tag, 11:15:** Die Zuteilung ist **3.2**, nicht 3.1 — Beleg und Folgen
+> im nächsten Eintrag. Der Satz „die eigene Arbeit ist 3.1“ oben bleibt als Irrtum stehen,
+> damit der Verlauf lesbar bleibt.
+
+## 2026-11-27 — Zuteilung korrigiert: eigene Arbeit ist 3.2 Aktualität und Veraltung
+
+**Entscheidung.** Die eigene Einzelarbeit ist **3.2 Aktualität und Veraltung**, nicht 3.1.
+Das ist die Entscheidung der Betreuung, nicht eine Wahl: Die Zuteilungstabelle (Stand
+27.11.2026, Spalte „Finale Zuteilung“) führt für diese Person 3.2; Themenwunsch 1 war 3.1,
+Wunsch 2 war 3.2. 3.1 ging an eine andere Person im Team.
+**Grund.** Die frühere Annahme stützte sich allein darauf, dass 3.1 und 3.2 in der Agenda
+nicht mehr als offen standen — daraus folgte nur „vergeben“, nicht „an mich“. Diese
+Schlussfolgerung war zu weit; die Tabelle entscheidet es.
+**Folge — der eigentliche Aufwand.** `report/` (22 Seiten, 13 Textseiten), `report/expose.tex`
+und [[E-Mail 2 – Kurzexposé]] sind für 3.1 geschrieben: Fragestellung, Hypothesen,
+Kapitel 3–8, Anhang A.1 (Faktkatalog) und A.3 (Modell/Prompt) hängen an „Konsistenz“.
+Der Korpus und die Datenquellen bleiben brauchbar ([[Datenquellen]]), die Argumentation
+nicht. Reihenfolge: Exposé auf 3.2 umstellen → bauen → Mail 2 senden → Bericht umschreiben.
+Bis dahin geht **nichts** an die Betreuung, was noch 3.1 beschreibt.
+**Was 3.2 besser macht.** Kein Goldstandard für Widersprüche nötig; die zweite Hälfte der
+Frage („lässt sich Veraltung vorhersagen?“) ist eine überwachte Lernaufgabe mit AUC und
+Kalibrierung — methodisch enger, in 13 Textseiten eher zu schaffen ([[3.2 Aktualität]]).
+**Offen.** Wie viel des 3.1-Textes als Vergleichskapitel wiederverwendbar ist (die
+Viererteilung abgelaufen/überholt/tot/ungepflegt braucht ihn teilweise); ob die Betreuung
+einen Wechsel auf ein offenes Thema (etwa 3.3) überhaupt noch zulässt — die Agenda sagt ja,
+geplant ist keiner.
+**Verworfen.** Bei 3.1 bleiben und die Zuteilung ignorieren (die Agenda vergibt, nicht die
+Wunschliste). Die Tabelle als „vorläufig“ abtun und zuwarten (jeder Tag ohne Umbau ist ein
+Tag, an dem der Bericht in die falsche Richtung wächst). Den Bericht nur im Titel ändern
+(3.1 und 3.2 messen Verschiedenes; ein Titeltausch wäre eine falsche Aussage im Text).
+
+## 2026-11-27 — ZAD-Workspace wird zur Arbeitsumgebung, Schedule Mo–Fr 12:00–21:00
+
+**Entscheidung.** Der Workspace auf dem ZAD-Cluster wird **von Anfang an** genutzt, nicht
+nur als Rückfallebene (so stand es in Mail 1 vom 24.11.). Gewünschte Schedule:
+**Montag bis Freitag 12:00–21:00**, kein Wochenende. Zugang:
+<https://desktop--trung-do-vm--sebastianbusse.code.zad-giessen.de/> (27.11.2026 geprüft,
+HTTP 401 — erreichbar, Anmeldung nötig).
+**Grund.** Die Betreuung hat den Workspace am 27.11.2026 eingerichtet (Mail, Wortlaut in
+[[Korrespondenz mit Busse]]). Er läuft zunächst 24 Stunden und stoppt dann automatisch,
+speichert aber den Zustand — ohne Schedule ist er außerhalb des Fensters nicht erreichbar.
+Die Zeiten folgen dem tatsächlichen Arbeitsrhythmus (Nachmittag und Abend), nicht dem
+Schema 09:00–17:00 aus der Mail.
+**Folge.** [[Status]] trägt einen Abschnitt „ZAD-Workspace“ mit Link, Beta-Hinweis,
+Supportweg über Christian Uhl und der Schedule. Der eigene Rechner bleibt Arbeitsplatz;
+Statuscheck, Wayback-Auswertung und Modellrechnung laufen auf dem Workspace. Weil das
+System Beta ist, bekommt der Stichtagslauf einen zweiten Termin als Rückfall.
+**Offen.** Ob die Schedule so eingerichtet wird und ob Abrufe nach außen (HTTP-Statuscheck)
+aus dem Cluster erlaubt sind und ob die VM eine feste IP hat — für die Webredaktion und
+`robots.txt`-Höflichkeit relevant. Erster Login und Prüfung der vorinstallierten Software
+stehen aus.
+**Verworfen.** Beim eigenen Rechner als alleiniger Umgebung bleiben (die Betreuung hat den
+Workspace für diese Arbeit bereitgestellt; ein späterer Umzug kostet nur Zeit). Eine
+Schedule über 24 Stunden am Tag beantragen (unnötig, das System fährt dann nie herunter,
+und der Nutzen ist null). Die zweite Bitte — Löschen der falschen StudIP-Datei — in einer
+eigenen Mail nachreichen (sie gehört in dieselbe Antwort, sonst entstehen zwei Threads für
+einen Vorgang).
+
+> **Nachtrag am selben Tag:** Die Betreuung hat die StudIP-Frage beantwortet — „Das ist kein
+> Problem, ich schaue mir nur die aktuelleste Version an und lösche gerne die .txt Datei.“
+> Der Satz steht im Wortlaut in [[Korrespondenz mit Busse]], weil die Mail im Postfach
+> versehentlich gelöscht wurde. Folge: für StudIP ist nichts weiter zu tun, die falsche
+> Datei wird entfernt, bewertet wird die neueste Version. Offen bleibt allein die Schedule;
+> die Antwortmail nennt deshalb nur noch die Zeiten.
+
+## 2026-11-29 — Fristen tragen ein Feld `erledigt`
+
+**Entscheidung.** `fristen.json` bekommt ein optionales Feld `erledigt` (Datum). Der
+27.11. steht dort mit `erledigt: 2026-11-27`; Discord und der Statusblock zeigen den
+Termin als erledigt, nicht als überfällig.
+**Grund.** Der Jour fixe wurde wahrgenommen, der Discord-Bericht meldete ihn aber weiter
+als „überfällig seit 2 Tagen“. Das Feld hält den Termin als Beleg im Verlauf, statt ihn
+zu löschen.
+**Verworfen.** Den Eintrag aus `fristen.json` entfernen (verliert den Nachweis und die
+Quelle); den 27.11. im Script als Sonderfall ausblenden (nicht datengetrieben, beim
+nächsten Termin derselbe Fehler).
+**Folge.** `board_sync.py` zeigt im AUTO-Block „☑ erledigt 27.11.2026“; `ops_data.py`
+überspringt erledigte Termine im Kalender.
+
+## 2026-11-29 — JLU-Tab in Glance bekommt Untertabs
+
+**Entscheidung.** Der JLU-Tab wird wie banbe ein Tab mit Untertabs: **Tổng quan** (die
+bisherige Seite), **JLU Spez**, **JLU Vis**. Die Untertabs sind echte Glance-Seiten und
+werden von `custom.js` aus der Hauptnavigation ausgeblendet.
+**Grund.** Die beiden JLU-Module haben unterschiedliche Artefakte (Bericht/Repo vs.
+Lernserver/Übungen); eine gemeinsame Seite mischt sie. Der JLU-Spez-Tab zeigt den
+detaillierten 3.2-Zeitplan aus `2026-11-27_agenda.md`, damit die nächsten Schritte ohne
+Vault-Suche sichtbar sind.
+**Verworfen.** Zwei neue Haupttabs (Navigation wächst auf fünf); zwei getrennte
+Glance-Instanzen (mehr Betrieb, geteilte Karten und Auth doppelt).
+**Preis.** Zwei zusätzliche Seiten und ein zweiter Satz Tab-Logik in `custom.js`; die
+Seiten müssen bei neuen Mönern gepflegt werden.
+
+## 2026-11-29 — Gesamtrepo als lokaler Klon in `gitlab/`, nicht im öffentlichen Vault
+
+**Entscheidung.** Das JLU-Gesamtrepo liegt als Klon unter `gitlab/project-jlu` und ist
+per `.gitignore` vom öffentlichen GitHub-Repo ausgeschlossen. Die Themenzuteilung mit den
+Namen anderer Studierender wird nicht nach `Project JLU/` kopiert.
+**Grund.** Der Klon macht neue Commits und das Protokoll sofort verfügbar. Das
+GitHub-Repo ist seit 23.11.2026 öffentlich; die Zuteilungstabelle enthält Namen von
+Mitstudierenden, die dort nicht veröffentlicht werden sollen. Das Ergebnisprotokoll ohne
+Namen liegt dagegen als Quelle in `Project JLU/protokolle/`.
+**Verworfen.** Den ganzen Klon nach `Project JLU/` legen (veröffentlicht Namen);
+die Zuteilung nur verlinken (GitLab verlangt Login, Link allein reicht nicht).
+**Grenze.** Neue Commits erscheinen erst nach `git pull` im Klon; Glance zeigt den
+letzten Stand des lokalen Klons, nicht das Live-Repo.
+
+## 2026-11-29 — Haken der 3.2-Karte schreiben in den Vault
+
+**Entscheidung.** Die Karte „Việc cần làm“ auf Glance ist direkt abhakbar. Der Haken
+liegt in `ops/data/jlu-spez-plan-done.json`, getrennt vom Plan-JSON, und wird bei jedem
+Klick in die automatische Notiz `30 Plan/3.2 Aufgaben (auto).md` geschrieben.
+**Grund.** Der Plan bleibt Quelle und wird nicht durch Klick-Zustand verändert; die
+Notiz ist in Obsidian lesbar und wird nur aus Plan + Haken neu erzeugt.
+**Grenze.** Die Karte ist fünf Minuten gecacht; `custom.js` gleicht den Haken beim Laden
+über `/jlu-spez-plan/state.json` ab. Ohne `DEADLINE_TOKEN` wird nichts geschrieben.
+
+## 2026-11-29 — Repo-Name `gamma-3-2-aktualitaet`, lokal vorbereitet, Remote von Hand
+
+**Entscheidung.** Das Arbeitsrepo heißt **`gamma-3-2-aktualitaet`**, liegt im eigenen
+Namensraum (keine Gruppe), Sichtbarkeit **privat**, Betreuung als **Reporter**. Der Inhalt
+ist lokal vorbereitet in `gitlab/gamma-3-2-aktualitaet` (Branch `main`, Commit `6c7e080`);
+das Projekt im JLU-GitLab und der erste Push passieren von Hand.
+**Grund.** Name nach dem Schema des Leitfadens `team-nummer-kurzthema`; der Slug wird von
+Hand gesetzt, weil „Aktualität" sonst zu `aktualitat` wird. Die Anlage im JLU-GitLab
+verlangt die Anmeldung mit der HRZ-Kennung — Zugangsdaten gehören weder in den Vault noch
+durch den Chat, also bleibt nur der Klick im Browser und danach der Push.
+**Verworfen.** Projekt per API mit einem persönlichen Token anlegen (das Token müsste durch
+Chat und Vault laufen). Das öffentliche GitHub-Repo als Arbeitsrepo weiterverwenden (der
+Leitfaden verlangt ein getrenntes privates Repo mit der Betreuung als Reporter; der Vault
+enthält Arbeitsnotizen, die niemand prüfen muss). `report/` unverändert ins neue Repo
+kopieren (der Bericht ist noch für 3.1 geschrieben).
+**Folge.** README trägt die Fragestellung 3.2; offen bleiben Projektanlage, Einladung,
+`git remote add origin …` und `git push -u origin main` ([[GitLab-Zugang und Repo-Anlage]]).
+Die Hypothese in einem Satz gehört bis 18.12. in dieselbe README.
+
+**Nachtrag (29.11.).** Der Haken läuft unter einem Lock; scheitert die Vault-Notiz,
+wird `jlu-spez-plan-done.json` auf den vorherigen Stand zurückgeschrieben und die Karte
+zeigt „Chưa lưu được“ statt „Đã ghi vào vault“. Die Untertabs werden per CSS bereits vor
+dem ersten Frame aus der Hauptnavigation entfernt; vorher hat `custom.js` sie erst nach
+dem Parsen versteckt, was beim Wechsel kurz die Namen einblendete (JLU und banbe).

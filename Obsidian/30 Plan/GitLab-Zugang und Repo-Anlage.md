@@ -1,12 +1,40 @@
 ---
 titel: GitLab-Zugang und Repo-Anlage
-stand: 2026-11-23
+stand: 2026-11-29
 ---
 
 # GitLab-Zugang und Repo-Anlage
 
 Ablauf für den eigenen Arbeitsbereich im JLU-GitLab: VPN, Anmeldung, Projekt, Struktur,
 Push. Regeln aus [[GitLab-Leitfaden (Quelle)]].
+
+## Stand 27.11.2026 — kein VPN nötig
+
+`https://gitlab.ub.uni-giessen.de/` antwortet vom eigenen Anschluss **ohne VPN** (HTTP 302,
+geprüft am 27.11.2026). Die IT-Sicherheitslücke aus der Mail der Betreuung vom 20.11.2026
+ist damit geschlossen. **Kein VPN-Antrag**, kein Profil im Cisco-Client einrichten.
+Abschnitt 1 und 2 sind damit Historie; gültig bleiben Anmeldung (3), Projektname (4),
+Einladung der Betreuung (5), Struktur (6), HTTPS mit Token (7) und Abgabe (8).
+Beleg der Mail: [[Korrespondenz mit Busse]].
+
+## Gesamtrepo `project-jlu`, Stand 29.11.2026
+
+- **Lokal geklont (29.11.2026):** `gitlab/project-jlu`, Commit `a2a6acc`, Branch `main`,
+  per `.gitignore` nicht im öffentlichen GitHub-Repo. Neu im Klon: das
+  Ergebnisprotokoll vom 27.11. und die Themenzuteilung (dort stehen die Namen anderer
+  Studierender, deshalb bleibt der Klon lokal). Lesekopie ist jetzt der Klon;
+  `Project JLU/` bleibt die eingelesene Quelle.
+- **Neuer Ordner `jour-fixe/`** mit `2026-11-27_agenda.md`; die Agenda ist als
+  `Project JLU/jour-fixe/2026-11-27_agenda.md` übernommen und eingelesen
+  ([[2026-11-27 agenda (Quelle)]]). Protokolle der Gesamtgruppe legt weiterhin die
+  Betreuung ab, Dateiname `JJJJ-MM-TT_anlass.md`, etwa `2026-11-27_gesamtgruppe.md`.
+- **`.gitlab-ci.yml`** enthält nur die GitLab-Vorlagen für SAST und Secret Detection. Ein
+  versehentlich committeter Token würde also gemeldet — trotzdem gilt: keine Tokens, keine
+  Zugangsdaten im Repo.
+- **ZIP-Export** `project-jlu-main.zip` und der entpackte Ordner `project-jlu-main/` sind
+  nur Archiv; die aktuelle Lesekopie ist `gitlab/project-jlu`.
+- **Rechte:** Das Gesamtrepo liest man nur; die eigene Arbeit liegt im eigenen Repo mit der
+  Betreuung als Reporter.
 
 ## Befund 23.11.2026 (auf dem eigenen Mac geprüft)
 
@@ -24,7 +52,7 @@ GitLab-Doku behauptet, HTTPS sei aus dem ganzen Internet erreichbar; für die Pl
 gilt der Befund. **Nicht geprüft:** ob es im Uninetz oder über VPN wirklich aufgeht —
 das zeigt erst der erste Login.
 
-## 1. VPN beantragen — blockiert alles Weitere
+## 1. VPN beantragen — am 27.11.2026 entfallen (nur Historie)
 
 Studierende bekommen den VPN-Zugang nicht selbst, sondern nur, wenn eine Lehrperson ihn
 beantragt. Die Betreuung hat im Kick-off zugesagt, das in der Woche ab 23.11.2026 zu
@@ -92,8 +120,8 @@ Name nach Schema `team-nummer-kurzthema`: klein, Bindestriche, keine Umlaute.
 | 3.5 | `gamma-3-5-mehrsprachigkeit` |
 
 Den Slug von Hand setzen: bei Umlauten wird er nicht zuverlässig automatisch erzeugt
-(„verständlichkeit" wird sonst `verstandlichkeit`). Endgültig erst nach der Zuteilung am
-27.11.2026, 11:00 — vorher ist der Name geraten.
+(„verständlichkeit" wird sonst `verstandlichkeit`). Für 3.2 steht der Name seit der
+Zuteilung am 27.11.2026 fest: **`gamma-3-2-aktualitaet`**.
 
 Sichtbarkeit **privat**, „Initialize repository with a README" ankreuzen.
 
@@ -129,7 +157,7 @@ erreichbar ist.
 
 1. GitLab → Avatar → Edit profile → Access Tokens → Add new token: Name `macbook-git`,
    Ablauf 2027-04-01, Scope `write_repository` (enthält Lesen). Token einmal kopieren.
-2. `git clone https://gitlab.ub.uni-giessen.de/[HRZ-Kennung]/gamma-3-1-konsistenz.git`
+2. `git clone https://gitlab.ub.uni-giessen.de/[HRZ-Kennung]/gamma-3-2-aktualitaet.git`
 3. Beim ersten Push fragt git nach Benutzer (= HRZ-Kennung) und Passwort (= Token);
    macOS legt beides im Schlüsselbund ab.
 4. Token nie in eine Datei, nie in den Vault, nie in ein Issue. Bei Verlust widerrufen
@@ -141,11 +169,41 @@ Die Betreuung legt ein Abgaberepo an und gibt kurz vor dem 01.04.2027 Schreibrec
 Dort einen Ordner mit **exakt dem Repo-Namen** anlegen und Bericht als PDF plus Code-
 und Datenstand hineinlegen.
 
+## Lokales Repo vorbereitet (29.11.2026)
+
+Der Ordner `gitlab/gamma-3-2-aktualitaet` ist ein eigenes Git-Repo (Branch `main`, Commit
+`6c7e080`) und über die Regel `gitlab/` vom öffentlichen GitHub-Repo ausgeschlossen.
+Inhalt: README mit der Fragestellung 3.2, `data/DATASHEET.md` als Gerüst, `requirements.txt`,
+`.gitignore` nach den Regeln des Leitfadens (Rohdaten, `.env`, `report/private.tex`,
+gebautes PDF) und die leeren Ordner `docs/`, `src/`, `notebooks/`, `tests/`, `data/raw/`,
+`data/processed/`.
+
+Was fehlt, ist der Remote: „New project" im JLU-GitLab setzt die Anmeldung mit der
+HRZ-Kennung voraus. Deshalb keine Anlage per API und kein Token in Vault oder Chat.
+
+```bash
+cd gitlab/gamma-3-2-aktualitaet
+git remote add origin https://gitlab.ub.uni-giessen.de/[HRZ-Kennung]/gamma-3-2-aktualitaet.git
+git push -u origin main
+```
+
+Vorher im Browser: Projekt `gamma-3-2-aktualitaet` im **eigenen Namensraum** (keine
+Gruppe), Sichtbarkeit **privat**, **ohne** „Initialize repository with a README" — sonst
+kollidiert der erste Push. Danach Manage → Members → Sebastian Busse, Rolle **Reporter**,
+und den Link per Mail an die Betreuung. Beim Push fragt git nach Benutzer
+(= HRZ-Kennung) und Passwort (= Access Token, Scope `write_repository`).
+
 ## Offene Punkte
 
-- VPN-Antrag: gestellt? bestätigt?
-- Zuteilung 27.11.2026: welcher Name gilt.
-- Erster Login und erster Push: erst dann ist der Zugang belegt.
+- VPN-Antrag: **entfällt** — GitLab am 27.11.2026 ohne VPN erreichbar (HTTP 302).
+- Einladung ins Gesamtrepo `project-jlu`: **erledigt** — der Klon am 29.11. ging ohne
+  Anmeldung; Schreibrechte braucht es nicht.
+- Zuteilung: **erledigt** — 3.2, Repo-Name `gamma-3-2-aktualitaet`.
+- **Eigenes Arbeitsrepo**: lokal fertig unter `gitlab/gamma-3-2-aktualitaet`; offen sind
+  nur Projektanlage im Browser, Einladung der Betreuung als Reporter und der erste Push
+  (Abschnitt „Lokales Repo vorbereitet").
+- Erster Login und erster Push: erst dann ist der Zugang belegt. Dabei prüfen, ob der Satz
+  in Mail 1 („einmal angemeldet") zutrifft; sonst korrigieren.
 
 ## Bezug
 
