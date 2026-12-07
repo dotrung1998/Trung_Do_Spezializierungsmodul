@@ -354,18 +354,18 @@ Dieser Block wird bei jedem Tageslauf aus `Obsidian/_tools/fristen.json` und dem
 neu geschrieben. Nicht von Hand bearbeiten — Änderungen gehören in `fristen.json`.
 
 <!-- AUTO:START -->
-**Fristen (automatisch, Stand 2026-12-06)**
+**Fristen (automatisch, Stand 2026-12-07)**
 
 | Termin | Was | Abstand | Wer |
 |---|---|---|---|
 | 2026-11-27, 11:00 | Zuteilung der Einzelarbeiten, erster Jour fixe (online) | ☑ erledigt 27.11.2026 | team |
-| 2026-12-01 | Offizieller Start des Bearbeitungszeitraums | **überfällig seit 5 T.** | team |
-| 2026-12-18, 11:00 | Gesamtmeeting vor Weihnachten (online) | in 12 Tagen | team |
-| 2027-01-29, 11:00 | Großer Jour fixe aller Teams, verbindlich | in 54 Tagen | team |
-| 2027-02-26, 11:00 | Großer Jour fixe aller Teams, verbindlich | in 82 Tagen | team |
-| 2027-03-25 | Zieltermin für die Abgabe | in 109 Tagen | person |
-| 2027-03-26, 11:00 | Abschlussgespräch (optional) | in 110 Tagen | team |
-| 2027-04-01 | Abgabe im Abgaberepo der Betreuung | in 116 Tagen | person |
+| 2026-12-01 | Offizieller Start des Bearbeitungszeitraums | **überfällig seit 6 T.** | team |
+| 2026-12-18, 11:00 | Gesamtmeeting vor Weihnachten (online) | in 11 Tagen | team |
+| 2027-01-29, 11:00 | Großer Jour fixe aller Teams, verbindlich | in 53 Tagen | team |
+| 2027-02-26, 11:00 | Großer Jour fixe aller Teams, verbindlich | in 81 Tagen | team |
+| 2027-03-25 | Zieltermin für die Abgabe | in 108 Tagen | person |
+| 2027-03-26, 11:00 | Abschlussgespräch (optional) | in 109 Tagen | team |
+| 2027-04-01 | Abgabe im Abgaberepo der Betreuung | in 115 Tagen | person |
 
 Board: 4 von 17 Karten erledigt; Quellenstand in [[Abgaben (auto)]].
 <!-- AUTO:END -->
