@@ -1,12 +1,12 @@
 ---
 titel: Abgaben (auto)
-stand: 2026-12-19
+stand: 2026-12-20
 automatisch: true
 ---
 
 # Abgaben (automatisch)
 
-Lauf: 2026-12-19 13:54. Quelle: die Dateien im Projektordner.
+Lauf: 2026-12-20 13:59. Quelle: die Dateien im Projektordner.
 
 | Artefakt | Datei | Größe | Stand | Frist |
 |---|---|---|---|---|
